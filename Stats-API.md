@@ -1,4 +1,3 @@
-# Stats API
 ## Get queue attributes
 
 ### Method
